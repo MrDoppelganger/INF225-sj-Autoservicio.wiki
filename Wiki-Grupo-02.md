@@ -35,7 +35,7 @@ Se considerará que el sistema cumple sus objetivos cuando se verifiquen las sig
 - El sistema mantiene una **navegación fluida y tiempos de respuesta adecuados**, sin interrupciones durante el uso de sus funcionalidades principales.
 
 - El sistema garantiza la **integridad y confidencialidad de la información del usuario**, especialmente en operaciones relacionadas con datos personales y transacciones financieras.
-- 
+
 # Actores relevantes 
 
 Los actores que interactúan de forma directa o indirecta con el sistema Portal de Autoservicio Institucional USM son los siguientes:
