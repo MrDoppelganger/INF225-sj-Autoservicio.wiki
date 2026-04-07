@@ -15,6 +15,16 @@ A partir de las funcionalidades visibles en el sistema (Información Personal, M
 
 ### Criterios de éxito
 
+1. El usuario puede iniciar sesión correctamente y acceder a las funcionalidades correspondientes.
+2. El usuario puede visualizar su información personal, incluyendo correos electrónicos registrados.
+3. El usuario puede actualizar sus correos electrónicos y estos quedan persistidos en el sistema.
+4. El usuario puede cambiar su contraseña de forma segura y sin errores.
+5. El usuario puede acceder al módulo de matrícula y completar el proceso correspondiente.
+6. El usuario puede consultar su estado de cuenta, visualizando cargos, saldos y detalles asociados.
+7. El usuario puede realizar pagos en línea exitosamente, completando el flujo externo de pago.
+8. El sistema refleja correctamente los pagos realizados en el estado de cuenta del usuario.
+9. El sistema responde en tiempos razonables y sin errores durante la navegación entre módulos.
+10. El sistema mantiene la seguridad de los datos personales y financieros del usuario.
 
 # Actores relevantes 
 
