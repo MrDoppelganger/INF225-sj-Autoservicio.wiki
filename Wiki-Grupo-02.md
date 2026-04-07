@@ -36,7 +36,31 @@ Se considerará que el sistema cumple sus objetivos cuando se verifiquen las sig
 
 - El sistema garantiza la **integridad y confidencialidad de la información del usuario**, especialmente en operaciones relacionadas con datos personales y transacciones financieras.
 # Actores relevantes 
+A continuación se identifican los actores que interactúan directa o indirectamente con el sistema Portal de Autoservicio Institucional USM:
 
+- **Estudiante**  
+  Usuario principal del sistema. Accede al portal para gestionar su información personal, realizar el proceso de matrícula, consultar su estado de cuenta y efectuar pagos en línea.
+
+- **Exalumno**  
+  Usuario que ya no mantiene una relación académica activa, pero que puede acceder al sistema para consultar información o realizar trámites habilitados.
+
+- **Sistema de Autenticación Institucional**  
+  Servicio encargado de validar las credenciales de los usuarios y permitir el acceso seguro al sistema.
+
+- **Sistema de Pagos Externo (Webpay u otro)**  
+  Plataforma externa que procesa las transacciones de pago realizadas por el usuario dentro del portal.
+
+- **Entidad Financiera / Banco**  
+  Institución que participa en la validación y ejecución de la transacción de pago iniciada por el usuario.
+
+- **Sistema de Correo Electrónico**  
+  Servicio utilizado para enviar notificaciones y comprobantes al usuario, como confirmaciones de pago u otros avisos relevantes.
+
+- **Área Administrativa / Financiera USM**  
+  Actor organizacional responsable de la gestión de cargos, aranceles, estados de cuenta y validaciones administrativas que el sistema presenta al usuario.
+
+- **Mesa de Servicios / Soporte Técnico**  
+  Encargada de asistir a los usuarios ante problemas de acceso, errores en el sistema o consultas relacionadas con su funcionamiento.
 # Diagrama de contexto
 
 # Modelo de dominio
