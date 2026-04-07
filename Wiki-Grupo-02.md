@@ -14,9 +14,6 @@ A partir de las funcionalidades visibles en el sistema (Información Personal, M
 7. Mejorar la eficiencia operativa institucional, disminuyendo la carga administrativa mediante automatización de procesos.
 
 ### Criterios de éxito
-
-## Criterios de éxito
-
 Se considerará que el sistema cumple sus objetivos cuando se verifiquen las siguientes condiciones:
 
 - El sistema permite al usuario **autenticarse correctamente**, garantizando acceso únicamente a usuarios válidos según su tipo de cuenta.
