@@ -41,6 +41,9 @@ Se considerará que el sistema cumple sus objetivos cuando se verifiquen las sig
 Los actores que interactúan de forma directa o indirecta con el sistema Portal de Autoservicio Institucional USM son los siguientes:
 - **Estudiante**  
   Usuario principal del sistema. Accede al portal para gestionar su información personal, realizar el proceso de matrícula, consultar su estado de cuenta y efectuar pagos en línea.
+- **Ex alumnos**
+- **Sistema de correo**
+- **Sistema de pagos**
 
 
 # Diagrama de contexto
