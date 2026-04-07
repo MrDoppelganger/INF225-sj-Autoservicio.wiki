@@ -13,6 +13,9 @@ A partir de las funcionalidades visibles en el sistema (Información Personal, M
 6. Permitir la autogestión segura de la cuenta, incluyendo cambio de contraseña y administración de datos de contacto.
 7. Mejorar la eficiencia operativa institucional, disminuyendo la carga administrativa mediante automatización de procesos.
 
+### Criterios de éxito
+
+
 # Actores relevantes 
 
 # Diagrama de contexto
