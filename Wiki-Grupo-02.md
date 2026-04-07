@@ -15,17 +15,29 @@ A partir de las funcionalidades visibles en el sistema (Información Personal, M
 
 ### Criterios de éxito
 
-1. El usuario puede iniciar sesión correctamente y acceder a las funcionalidades correspondientes.
-2. El usuario puede visualizar su información personal, incluyendo correos electrónicos registrados.
-3. El usuario puede actualizar sus correos electrónicos y estos quedan persistidos en el sistema.
-4. El usuario puede cambiar su contraseña de forma segura y sin errores.
-5. El usuario puede acceder al módulo de matrícula y completar el proceso correspondiente.
-6. El usuario puede consultar su estado de cuenta, visualizando cargos, saldos y detalles asociados.
-7. El usuario puede realizar pagos en línea exitosamente, completando el flujo externo de pago.
-8. El sistema refleja correctamente los pagos realizados en el estado de cuenta del usuario.
-9. El sistema responde en tiempos razonables y sin errores durante la navegación entre módulos.
-10. El sistema mantiene la seguridad de los datos personales y financieros del usuario.
+## Criterios de éxito
 
+Se considerará que el sistema cumple sus objetivos cuando se verifiquen las siguientes condiciones:
+
+- El sistema permite al usuario **autenticarse correctamente**, garantizando acceso únicamente a usuarios válidos según su tipo de cuenta.
+
+- El usuario puede **visualizar su información personal registrada** (por ejemplo, correos electrónicos) de manera completa y consistente.
+
+- El sistema permite al usuario **actualizar su información de contacto**, asegurando la persistencia y correcta visualización de los cambios realizados.
+
+- El usuario puede **modificar su contraseña** mediante un mecanismo seguro, validando correctamente las credenciales actuales y las nuevas.
+
+- El usuario puede **acceder al módulo de matrícula** y completar el proceso sin errores, con confirmación clara del estado de la operación.
+
+- El sistema permite al usuario **consultar su estado de cuenta**, incluyendo cargos, saldos y detalles asociados, de forma clara y actualizada.
+
+- El usuario puede **seleccionar y pagar cargos pendientes** mediante el módulo de pago en línea, completando exitosamente la transacción.
+
+- El sistema **registra y refleja correctamente los pagos realizados**, actualizando el estado de cuenta en concordancia con la transacción.
+
+- El sistema mantiene una **navegación fluida y tiempos de respuesta adecuados**, sin interrupciones durante el uso de sus funcionalidades principales.
+
+- El sistema garantiza la **integridad y confidencialidad de la información del usuario**, especialmente en operaciones relacionadas con datos personales y transacciones financieras.
 # Actores relevantes 
 
 # Diagrama de contexto
