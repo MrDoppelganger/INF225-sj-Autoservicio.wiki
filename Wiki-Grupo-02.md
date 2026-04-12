@@ -53,4 +53,4 @@ Los actores que interactúan de forma directa con el sistema **Portal de Autoser
   Actor organizacional responsable de proveer y mantener la información administrativa del sistema, como cargos, estado de cuenta y actualizaciones asociadas a los usuarios.
 # Diagrama de contexto
 ![WhatsApp_Image_2026-04-07_at_15.56.35](uploads/eaeb149e9f355691f5179a3f0c28f2e4/WhatsApp_Image_2026-04-07_at_15.56.35.jpeg)
-# Modelo de dominio
+# Modelo de dominio![Modelado_de_objetos_de_dominio](uploads/f901e80464f460e0daad68006424054b/Modelado_de_objetos_de_dominio.png)
