@@ -1,5 +1,6 @@
 # Wiki Grupo 02
 Hito 1.
+
 Los elementos documentados de nuestro proyecto se encuentran organizados en las siguientes secciones:
 
 * [Objetivos y criterios de éxito](https://gitlab.inf.utfsm.cl/inf236-2026-1/inf236-sj-02/-/wikis/Wiki-Grupo-02/Objetivos-y-criterios)
