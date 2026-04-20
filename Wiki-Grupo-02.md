@@ -1,4 +1,4 @@
-#Hito 1.
+# Hito 1.
 
 Los elementos documentados de nuestro proyecto se encuentran organizados en las siguientes secciones:
 
@@ -8,4 +8,3 @@ Los elementos documentados de nuestro proyecto se encuentran organizados en las 
 * [Modelo de dominio](https://gitlab.inf.utfsm.cl/inf236-2026-1/inf236-sj-02/-/wikis/Wiki-Grupo-02/Modelo-de-dominio)
 
 ---
-**Nota:** Próximamente se integrarán las páginas de *Evidencia proyecto base* y *Diagramas de secuencia* correspondientes al Hito 2.
