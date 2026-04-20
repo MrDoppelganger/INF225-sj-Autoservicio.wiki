@@ -1,5 +1,4 @@
-# Wiki Grupo 02
-Hito 1.
+#Hito 1.
 
 Los elementos documentados de nuestro proyecto se encuentran organizados en las siguientes secciones:
 
