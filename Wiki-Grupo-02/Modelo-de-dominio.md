@@ -1,1 +1,1 @@
-![image](uploads/c3a0df744d027982dc5715d2a67d6874/image.png)
+![Modelado_de_objetos_de_dominio__1_](uploads/e66d241300dde0024a9c74ad04eea121/Modelado_de_objetos_de_dominio__1_.png)
