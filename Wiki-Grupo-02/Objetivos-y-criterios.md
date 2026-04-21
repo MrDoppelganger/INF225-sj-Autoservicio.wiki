@@ -6,6 +6,7 @@ title: Objetivos y criterios de éxito
 
 
 
+
 ### Objetivos del sistema
 
 El Portal de Autoservicio Institucional USM tiene como objetivo principal permitir que los usuarios (estudiantes) gestionen de manera autónoma su información personal, académica y financiera dentro de la UTFSM.
@@ -17,7 +18,7 @@ A partir del problema de que la página web es poco amigable con el usuario, dif
 
 - Unificar acceso de alumno regular, alumnos nuevos y exalumnos, ya que actualmente las tres modalidades de inicio de sesión funcionan iguales.
 
-- Que los certificados solicitados sean enviados para descargar directo al correo institucional.
+- Automatizar el proceso de entrega de certidicados para que el usuario reciba directamente el documento en su correo institucional, evitando tener que recargar y volver al mismo apartado para poder descargarlo
 
 - Solucionar descoordinación frente a la deuda de aranceles, y el tiempo de espera de la validación del CAE que puede confundir al estudiante respecto de su estado financiero
 
