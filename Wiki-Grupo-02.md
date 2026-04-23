@@ -9,4 +9,5 @@ Los elementos documentados de nuestro proyecto se encuentran organizados en las 
 * [Evidencias](https://gitlab.inf.utfsm.cl/inf236-2026-1/inf236-sj-02/-/wikis/Wiki-Grupo-02/evidencias)
 ---
 # Hito 2.
+* [Evidencias](https://gitlab.inf.utfsm.cl/inf236-2026-1/inf236-sj-02/-/wikis/Wiki-Grupo-02/evidencias)
 * [Diagramas de secuencia](https://gitlab.inf.utfsm.cl/inf236-2026-1/inf236-sj-02/-/wikis/Wiki-Grupo-02/Diagramas-de-secuencia)
