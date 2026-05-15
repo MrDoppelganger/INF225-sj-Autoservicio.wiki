@@ -15,4 +15,4 @@ Los elementos documentados de nuestro proyecto se encuentran organizados en las 
 ---
 # Hito 3.
 * Se elimino la HU inválida y todo lo relacionado con ella en [Objetivos y criterios de éxito](https://gitlab.inf.utfsm.cl/inf236-2026-1/inf236-sj-02/-/wikis/Wiki-Grupo-02/Objetivos-y-criterios) y su Diagrama de secuencia de igual forma.
-* 
+* Se subió una de las HU existentes a las principales, para ocupar el lugar de la HU inválida.
