@@ -16,119 +16,166 @@ Esta sección documentamos la forma en que se utilizará la API de Node.js en el
 - **Request:**
   ```json
   {
-    "rut": "20123456-7",
-    "password": "miPassword123"
+    "rut": "12345678-9",
+    "password": "1234"
   }
-  ```
-- **Response:**
-  ```json
-  {
-    "success": true,
-    "user": {
-      "id": 101,
-      "nombre": "Andrés Silva",
-      "perfil": "Estudiante Regular"
-    }
+
+```
+
+* **Response:**
+```json
+{
+  "success": true,
+  "user": {
+    "id": 1,
+    "rut": "12345678-9",
+    "perfil": "Estudiante Regular",
+    "nombre": "Estudiante Prueba",
+    "situacion_academica": "Regular"
   }
-  ```
+}
+
+```
+
+
 
 ---
 
 ## 2. Escenario: Gestión de Información Personal y Bancaria
+
 **Contexto:** El estudiante revisa su información institucional y actualiza sus datos bancarios para futuros reembolsos.
 
 ### Obtener Información Personal
-- **Archivo Frontend:** `InformacionPersonal.tsx`
-- **Llamada a la API:** `GET /api/usuario/info/:userId`
-- **Explicación y Uso:** Se ejecuta automáticamente al cargar la vista. Solicita los datos académicos y de contacto del usuario activo para renderizar el panel principal.
-- **Response:**
-  ```json
-  {
-    "nombre": "Andrés Silva",
-    "rut": "20.123.456-7",
-    "carrera": "Ingeniería Civil Informática",
-    "email": "andres.silva@alumnos.usm.cl"
-  }
-  ```
+
+* **Archivo Frontend:** `InformacionPersonal.tsx`
+* **Llamada a la API:** `GET /api/usuario/info/:id`
+* **Explicación y Uso:** Se ejecuta automáticamente al cargar la vista. Solicita los datos académicos y de contacto del usuario activo para renderizar el panel principal.
+* **Response:**
+```json
+{
+  "rut": "12345678-9",
+  "nombre": "Estudiante Prueba",
+  "perfil": "Estudiante Regular",
+  "carrera": "Ingeniería Civil Informática",
+  "situacion_academica": "Regular",
+  "email": "estudiante.prueba@usm.cl",
+  "email_personal": "personal@gmail.com",
+  "email_apoderado": "apoderado@gmail.com",
+  "telefono": "+56 9 1234 5678",
+  "direccion": "Av. España 1680, Valparaíso"
+}
+
+```
+
+
 
 ### Obtener Datos Bancarios
-- **Archivo Frontend:** `PerfilBancario.tsx`
-- **Llamada a la API:** `GET /api/perfil/bancario/:userId`
-- **Explicación y Uso:** Consumido al renderizar la sección bancaria para verificar si el alumno ya tiene una cuenta registrada y precargarla en la interfaz.
-- **Response (Si existen datos):**
-  ```json
-  {
-    "banco": "Banco Estado",
-    "tipo_cuenta": "Cuenta RUT",
-    "numero_cuenta": "20123456",
-    "rut_titular": "20123456-7"
-  }
-  ```
+
+* **Archivo Frontend:** `PerfilBancario.tsx`
+* **Llamada a la API:** `GET /api/perfil/bancario/:id_estudiante`
+* **Explicación y Uso:** Consumido al renderizar la sección bancaria para verificar si el alumno ya tiene una cuenta registrada y precargarla en la interfaz.
+* **Response (Si existen datos):**
+```json
+{
+  "banco": "Banco Estado",
+  "tipo_cuenta": "Cuenta RUT",
+  "numero_cuenta": "12345678",
+  "rut_titular": "12345678-9"
+}
+
+```
+
+
 
 ### Actualizar Datos Bancarios
-- **Archivo Frontend:** `PerfilBancario.tsx`
-- **Llamada a la API:** `PUT /api/perfil/bancario/:userId`
-- **Explicación y Uso:** Se utiliza cuando el estudiante envía el formulario con datos nuevos o editados. Persiste la información en PostgreSQL.
-- **Request:**
-  ```json
-  {
-    "banco": "Banco de Chile",
-    "tipo_cuenta": "Cuenta Corriente",
-    "numero_cuenta": "987654321",
-    "rut_titular": "20123456-7"
-  }
-  ```
+
+* **Archivo Frontend:** `PerfilBancario.tsx`
+* **Llamada a la API:** `PUT /api/perfil/bancario/:id_estudiante`
+* **Explicación y Uso:** Se utiliza cuando el estudiante envía el formulario con datos nuevos o editados. Persiste la información en PostgreSQL.
+* **Request:**
+```json
+{
+  "banco": "Banco de Chile",
+  "tipo_cuenta": "Cuenta Corriente",
+  "numero_cuenta": "987654321",
+  "rut_titular": "12345678-9"
+}
+
+```
+
+
+* **Response:**
+```json
+{
+  "success": true,
+  "message": "Datos actualizados."
+}
+
+```
+
+
 
 ---
 
 ## 3. Escenario: Flexibilidad en el Pago de Aranceles
+
 **Contexto:** El estudiante visualiza su deuda neta (arancel menos beneficios), revisa su historial y realiza abonos personalizados.
 
 ### Cargar Estado de Cuenta
-- **Archivo Frontend:** `PagoArancel.tsx`
-- **Llamada a la API:** `GET /api/finanzas/:userId`
-- **Explicación y Uso:** Extrae los totales financieros al montar el componente para renderizar las tarjetas de Arancel Bruto, Beneficios Validados y el Saldo Neto a pagar.
-- **Response:**
-  ```json
-  {
-    "arancel_bruto": 4800000,
-    "beneficios_validados": 2300000,
-    "saldo_neto": 2500000
-  }
-  ```
+
+* **Archivo Frontend:** `PagoArancel.tsx`
+* **Llamada a la API:** `GET /api/finanzas/:id_estudiante`
+* **Explicación y Uso:** Extrae los totales financieros al montar el componente para renderizar las tarjetas de Arancel Bruto, Beneficios Validados y el Saldo Neto a pagar.
+* **Response:**
+```json
+{
+  "arancel_bruto": "3500000.00",
+  "beneficios_validados": "1500000.00",
+  "saldo_neto": "2000000.00"
+}
+
+```
+
+
 
 ### Ver Historial de Transacciones
-- **Archivo Frontend:** `PagoArancel.tsx`
-- **Llamada a la API:** `GET /api/finanzas/historial/:userId`
-- **Explicación y Uso:** Se gatilla al abrir el modal de auditoría. Obtiene el registro histórico de pagos del estudiante.
-- **Response:**
-  ```json
-  [
-    {
-      "fecha": "2026-03-15T14:30:00.000Z",
-      "monto": 250000,
-      "mes_referencia": "Marzo"
-    }
-  ]
-  ```
+
+* **Archivo Frontend:** `PagoArancel.tsx`
+* **Llamada a la API:** `GET /api/finanzas/historial/:id_estudiante`
+* **Explicación y Uso:** Se gatilla al abrir el modal de auditoría. Obtiene el registro histórico de pagos del estudiante.
+* **Response:**
+```json
+[
+  {
+    "monto": "500000.00",
+    "fecha": "2026-06-12T14:30:00.000Z"
+  }
+]
+
+```
+
+
 
 ### Procesar Nuevo Pago
-- **Archivo Frontend:** `PagoArancel.tsx`
-- **Llamada a la API:** `POST /api/finanzas/pago`
-- **Explicación y Uso:** Ejecutado cuando el estudiante confirma un abono. Envía el monto al backend para actualizar el saldo deudor y retornar la confirmación.
-- **Request:**
-  ```json
-  {
-    "userId": 101,
-    "monto": 150000,
-    "mes_referencia": null
-  }
-  ```
-- **Response:**
-  ```json
-  {
-    "success": true,
-    "message": "Pago procesado exitosamente.",
-    "nuevo_saldo_neto": 2350000
-  }
-  ```
+
+* **Archivo Frontend:** `PagoArancel.tsx`
+* **Llamada a la API:** `POST /api/finanzas/pago`
+* **Explicación y Uso:** Ejecutado cuando el estudiante confirma un abono. Envía el monto al backend para actualizar el saldo deudor y retornar la confirmación.
+* **Request:**
+```json
+{
+  "id_estudiante": 1,
+  "monto_abono": 150000,
+  "mes_referencia": "Marzo-Julio"
+}
+
+```
+
+
+* **Response:**
+```json
+{
+  "success": true
+}
+
+```
