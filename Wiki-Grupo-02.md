@@ -17,3 +17,7 @@ Los elementos documentados de nuestro proyecto se encuentran organizados en las 
 * Se elimino la HU inválida y todo lo relacionado con ella en [Objetivos y criterios de éxito](https://gitlab.inf.utfsm.cl/inf236-2026-1/inf236-sj-02/-/wikis/Wiki-Grupo-02/Objetivos-y-criterios) y su Diagrama de secuencia de igual forma.
 * Se subió una de las HU existentes a las principales, para ocupar el lugar de la HU inválida.
 * [Prototipo | Hito 3](https://youtu.be/r0ktqbcTGLI)
+---
+# Hito 4.
+* se modificó el modelo de dominio y diagrama de contexto en base a los comentarios del cliente
+* se añadió la seccion de servicios [Servicios](https://gitlab.inf.utfsm.cl/inf236-2026-1/inf236-sj-02/-/wikis/Wiki-Grupo-02/%7BServicios%7D) para explicar la utilizaxión de la *API* 
