@@ -2,6 +2,7 @@
 title: Servicios
 ---
 
+
 # Servicios
 
 Esta sección documentamos la forma en que se utilizará la API de Node.js en el contexto de los escenarios relevantes identificados en la realización del prototipo.
@@ -179,6 +180,13 @@ Esta sección documentamos la forma en que se utilizará la API de Node.js en el
   "success": true
 }
 
+
+
+
+```
+
+---
+
 ### 4. Escenario: Obtención de Certificados Académicos
 
 **Contexto:** El usuario (que puede ser Estudiante Regular o Exalumno) ingresa al módulo de certificados para solicitar y descargar documentación oficial. La interfaz se adapta dinámicamente, habilitando o deshabilitando opciones (como el Certificado de Título) dependiendo de si el usuario mantiene deudas o si ya está titulado, lo cual se verifica en la carga inicial de su perfil en el Dashboard.
@@ -198,6 +206,3 @@ Esta sección documentamos la forma en que se utilizará la API de Node.js en el
 * **Explicación y Uso:** Para el prototipo (Hito 4), al presionar solicitar en el Certificado de Título (ID 4), se maneja el evento mediante un estado local en React (`useState`) que despliega un modal o Pop-up indicando que el documento ha sido solicitado correctamente y está listo para su descarga. Para otros certificados, se arroja una alerta de "próximamente". 
 
 *(Nota: En una fase posterior de desarrollo, este botón gatillaría un endpoint transaccional como `POST /api/certificados/solicitar` que generaría el PDF en el servidor).*
-
-
-```
