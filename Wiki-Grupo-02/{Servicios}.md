@@ -4,6 +4,7 @@ title: Servicios
 
 
 
+
 # Servicios
 
 Esta sección documentamos la forma en que se utilizará la API de Node.js en el contexto de los escenarios relevantes identificados en la realización del prototipo.
@@ -208,11 +209,6 @@ Esta sección documentamos la forma en que se utilizará la API de Node.js en el
 
 *(Nota: En una fase posterior de desarrollo, este botón gatillaría un endpoint transaccional como `POST /api/certificados/solicitar` que generaría el PDF en el servidor).*
 
-
-
-```
-
----
 
 
 ### 5. Escenario: Bandeja Centralizada de Gestión de Consultas
