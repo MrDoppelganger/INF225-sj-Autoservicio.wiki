@@ -5,6 +5,7 @@ title: Servicios
 
 
 
+
 # Servicios
 
 Esta sección documentamos la forma en que se utilizará la API de Node.js en el contexto de los escenarios relevantes identificados en la realización del prototipo.
@@ -189,7 +190,7 @@ Esta sección documentamos la forma en que se utilizará la API de Node.js en el
 
 ---
 
-### 4. Escenario: Obtención de Certificados Académicos
+## 4. Escenario: Obtención de Certificados Académicos
 
 **Contexto:** El usuario (que puede ser Estudiante Regular o Exalumno) ingresa al módulo de certificados para solicitar y descargar documentación oficial. La interfaz se adapta dinámicamente, habilitando o deshabilitando opciones (como el Certificado de Título) dependiendo de si el usuario mantiene deudas o si ya está titulado, lo cual se verifica en la carga inicial de su perfil en el Dashboard.
 
@@ -211,7 +212,7 @@ Esta sección documentamos la forma en que se utilizará la API de Node.js en el
 
 
 
-### 5. Escenario: Bandeja Centralizada de Gestión de Consultas
+## 5. Escenario: Bandeja Centralizada de Gestión de Consultas
 **Contexto:** El usuario con rol de Administrador accede a un panel exclusivo de gestión para visualizar, priorizar y atender las solicitudes o problemas reportados por los estudiantes. El sistema filtra las consultas activas y cruza la información con los datos de contacto del alumno.
 
 #### Obtener Listado de Consultas Pendientes
