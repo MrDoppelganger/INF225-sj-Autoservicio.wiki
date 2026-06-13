@@ -3,6 +3,7 @@ title: Servicios
 ---
 
 
+
 # Servicios
 
 Esta sección documentamos la forma en que se utilizará la API de Node.js en el contexto de los escenarios relevantes identificados en la realización del prototipo.
@@ -206,3 +207,39 @@ Esta sección documentamos la forma en que se utilizará la API de Node.js en el
 * **Explicación y Uso:** Para el prototipo (Hito 4), al presionar solicitar en el Certificado de Título (ID 4), se maneja el evento mediante un estado local en React (`useState`) que despliega un modal o Pop-up indicando que el documento ha sido solicitado correctamente y está listo para su descarga. Para otros certificados, se arroja una alerta de "próximamente". 
 
 *(Nota: En una fase posterior de desarrollo, este botón gatillaría un endpoint transaccional como `POST /api/certificados/solicitar` que generaría el PDF en el servidor).*
+
+
+
+```
+
+---
+
+
+### 5. Escenario: Bandeja Centralizada de Gestión de Consultas
+**Contexto:** El usuario con rol de Administrador accede a un panel exclusivo de gestión para visualizar, priorizar y atender las solicitudes o problemas reportados por los estudiantes. El sistema filtra las consultas activas y cruza la información con los datos de contacto del alumno.
+
+#### Obtener Listado de Consultas Pendientes
+* **Archivo Frontend:** `BandejaConsultas.tsx`
+* **Llamada a la API:** `GET /api/admin/consultas/pendientes`
+* **Explicación y Uso:** Se ejecuta automáticamente al cargar (montar) la vista de la bandeja. El backend realiza una consulta a PostgreSQL uniendo (`JOIN`) las tablas `consultas` y `usuarios` para extraer el nombre y correo institucional del solicitante. Aplica un filtro para traer únicamente aquellas con estado "Pendiente" y las ordena cronológicamente de la más antigua a la más reciente (`ORDER BY fecha ASC`) para facilitar su priorización.
+
+* **Response:**
+```json
+[
+  {
+    "id": 1,
+    "fecha": "2026-06-10T13:15:00.000Z",
+    "asunto": "Problema carga de notas",
+    "mensaje": "Hola, no puedo visualizar mis calificaciones en Aula desde SIGA.",
+    "nombre": "Estudiante Prueba",
+    "correo_institucional": "estudiante.prueba@usm.cl"
+  },
+  {
+    "id": 2,
+    "fecha": "2026-06-11T18:30:00.000Z",
+    "asunto": "Desfase validación CAE",
+    "mensaje": "Estimados, ingresé mi pagaré del CAE pero mi saldo neto no disminuye.",
+    "nombre": "Estudiante Prueba",
+    "correo_institucional": "estudiante.prueba@usm.cl"
+  }
+]
