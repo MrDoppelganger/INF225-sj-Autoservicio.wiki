@@ -21,3 +21,4 @@ Los elementos documentados de nuestro proyecto se encuentran organizados en las 
 # Hito 4.
 * se modificó el modelo de dominio y diagrama de contexto en base a los comentarios del cliente
 * se añadió la seccion de servicios [Servicios](https://gitlab.inf.utfsm.cl/inf236-2026-1/inf236-sj-02/-/wikis/Wiki-Grupo-02/%7BServicios%7D) para explicar la utilizaxión de la *API* 
+* se añadió una nueva HU con el nombre de "Bandeja Centralizada para el Administrador"
