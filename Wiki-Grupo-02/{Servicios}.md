@@ -6,6 +6,7 @@ title: Servicios
 
 
 
+
 # Servicios
 
 Esta sección documentamos la forma en que se utilizará la API de Node.js en el contexto de los escenarios relevantes identificados en la realización del prototipo.
@@ -238,5 +239,66 @@ Esta sección documentamos la forma en que se utilizará la API de Node.js en el
     "mensaje": "Estimados, ingresé mi pagaré del CAE pero mi saldo neto no disminuye.",
     "nombre": "Estudiante Prueba",
     "correo_institucional": "estudiante.prueba@usm.cl"
+  }
+]
+
+
+
+
+## 6. Escenario: Centro de Soporte y Autogestión de Inconvenientes (Estudiante)
+**Contexto** El usuario (Alumno o Exalumno) accede a su perfil personal para enviar consultas o reportar problemas técnicos/administrativos a través del portal, y posteriormente revisa el estado y respuestas de sus requerimientos.
+
+#### Crear Nueva Consulta (Ticket)
+
+* **Archivo Frontend:** `InformacionPersonal.tsx`
+* **Llamada a la API:** `POST /api/consultas`
+* **Explicación y Uso:** Se gatilla cuando el estudiante completa los campos de "Asunto" y "Mensaje" en el Centro de Soporte. El backend inserta el nuevo registro en la base de datos con el estado inicial "Pendiente" y retorna el ID generado (Ticket ID) para mostrárselo al usuario como comprobante.
+
+* **Request:**
+
+```json
+[
+  {
+    "id_usuario": 1,
+    "asunto": "Consulta sobre certificados",
+    "mensaje": "Necesito saber cuándo estará disponible el certificado de alumno regular."
+  }
+]
+
+
+
+
+
+* **Response:**
+```json
+[
+  {
+   "success": true,
+   "id_consulta": 3
+  }
+]
+
+
+#### Ver Historial de Mis Consultas
+* **Archivo Frontend:** `InformacionPersonal.tsx`
+* **Llamada a la API:** `GET /api/consultas/:id_usuario`
+* **Explicación y Uso:** Ejecutado al hacer clic en "Ver Mis Consultas". El sistema consulta la base de datos buscando todos los tickets asociados al ID del estudiante activo, trayendo el historial completo con sus estados actuales ("Pendiente" o "Respondida") ordenados desde el más reciente al más antiguo.
+
+* **Response:**
+```json
+[
+  {
+    "id": 3,
+    "fecha": "2026-06-25T10:00:00.000Z",
+    "asunto": "Consulta sobre certificados",
+    "estado": "Respondida",
+    "respuesta": "Estará disponible a partir de la próxima semana."
+  },
+  {
+    "id": 1,
+    "fecha": "2026-06-10T13:15:00.000Z",
+    "asunto": "Problema carga de notas",
+    "estado": "Pendiente",
+    "respuesta": null
   }
 ]
