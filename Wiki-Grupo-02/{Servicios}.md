@@ -7,6 +7,7 @@ title: Servicios
 
 
 
+
 # Servicios
 
 Esta sección documentamos la forma en que se utilizará la API de Node.js en el contexto de los escenarios relevantes identificados en la realización del prototipo.
@@ -211,7 +212,9 @@ Esta sección documentamos la forma en que se utilizará la API de Node.js en el
 
 *(Nota: En una fase posterior de desarrollo, este botón gatillaría un endpoint transaccional como `POST /api/certificados/solicitar` que generaría el PDF en el servidor).*
 
+```
 
+---
 
 ## 5. Escenario: Bandeja Centralizada de Gestión de Consultas
 **Contexto:** El usuario con rol de Administrador accede a un panel exclusivo de gestión para visualizar, priorizar y atender las solicitudes o problemas reportados por los estudiantes. El sistema filtra las consultas activas y cruza la información con los datos de contacto del alumno.
@@ -244,7 +247,9 @@ Esta sección documentamos la forma en que se utilizará la API de Node.js en el
 
 
 
+```
 
+---
 ## 6. Escenario: Centro de Soporte y Autogestión de Inconvenientes (Estudiante)
 **Contexto** El usuario (Alumno o Exalumno) accede a su perfil personal para enviar consultas o reportar problemas técnicos/administrativos a través del portal, y posteriormente revisa el estado y respuestas de sus requerimientos.
 
