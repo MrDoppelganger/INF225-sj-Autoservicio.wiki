@@ -26,3 +26,4 @@ Los elementos documentados de nuestro proyecto se encuentran organizados en las 
 # Hito 5.
 * se terminaron todas las HU y se actualizó su estado
 * se añadió la vista de [Resultados finales]()
+* [video de cierre]()
