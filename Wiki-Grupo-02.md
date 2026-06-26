@@ -25,5 +25,5 @@ Los elementos documentados de nuestro proyecto se encuentran organizados en las 
 ---
 # Hito 5.
 * se terminaron todas las HU y se actualizó su estado
-* se añadió la vista de [Resultados finales]()
-* [video de cierre]()
+* se añadió la vista de [Resultados finales](https://gitlab.inf.utfsm.cl/inf236-2026-1/inf236-sj-02/-/wikis/Wiki-Grupo-02/%7BResultados-finales%7D)
+* [video de cierre](https://youtu.be/c3bMjtekJhw)
